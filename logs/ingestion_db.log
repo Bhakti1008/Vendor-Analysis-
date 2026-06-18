@@ -1,0 +1,27 @@
+2025-09-12 16:52:53,669- INFO - Ingesting begin_inventory.csv in db
+2025-09-12 16:52:57,267- INFO - Ingesting end_inventory.csv in db
+2025-09-12 16:53:08,461- INFO - Ingesting purchases.csv in db
+2025-09-12 16:54:05,407- INFO - Ingesting purchase_prices.csv in db
+2025-09-12 16:54:36,366- INFO - Ingesting sales.csv in db
+2025-09-12 17:00:57,201- INFO - Ingesting vendor_invoice.csv in db
+2025-09-12 17:00:57,438- INFO - Ingestion completed
+2025-09-12 17:00:57,438- INFO - Total time taken: {total} minutes
+2025-09-12 17:07:57,095- INFO - Ingesting begin_inventory.csv in db
+2025-09-12 17:08:00,764- INFO - Ingesting end_inventory.csv in db
+2025-09-12 17:08:11,795- INFO - Ingesting purchases.csv in db
+2025-09-12 17:15:05,674- INFO - Ingesting begin_inventory.csv in db
+2025-09-12 17:15:08,888- INFO - Ingesting end_inventory.csv in db
+2025-09-12 17:15:19,702- INFO - Ingesting purchases.csv in db
+2025-09-12 17:16:12,934- INFO - Ingesting purchase_prices.csv in db
+2025-09-12 17:16:44,221- INFO - Ingesting sales.csv in db
+2025-09-12 17:23:40,767- INFO - Ingesting vendor_invoice.csv in db
+2025-09-12 17:23:41,005- INFO - Ingestion completed
+2025-09-12 17:23:41,005- INFO - Total time taken: 8.598103443781534 minutes
+2025-09-12 17:24:42,677- INFO - Ingesting begin_inventory.csv in db
+2025-09-12 17:24:46,491- INFO - Ingesting end_inventory.csv in db
+2025-09-12 17:24:58,548- INFO - Ingesting purchases.csv in db
+2025-09-12 17:25:57,412- INFO - Ingesting purchase_prices.csv in db
+2025-09-12 17:26:30,410- INFO - Ingesting sales.csv in db
+2025-09-12 17:33:05,165- INFO - Ingesting vendor_invoice.csv in db
+2025-09-12 17:33:05,409- INFO - Ingestion completed
+2025-09-12 17:33:05,409- INFO - Total time taken: 8.387250665823618 minutes
